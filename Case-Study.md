@@ -1,4 +1,4 @@
-#OpenStreetMap-UPLB: An Easier of Planning Ahead
+#OpenStreetMap-UPLB: An Easier Way of Planning Ahead
 
 Recently, the development of pathways for the optic fibers residing underground the area the University of the Philippines- Los Baños are being pushed through. Because of this, OpenStreetMap was proposed to be used since it will be able to provide the necessary maps of the various locations that can be found inside the university. To protect the information of the plans that will be made through this application, it was proposed that to a site must be created so that, in accessing the tool, the user involved will be faced with a login/logout system so that only those with viable accounts within the site can access a certain group's work.
 
