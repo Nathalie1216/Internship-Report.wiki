@@ -8,6 +8,7 @@ July 6 - 17, 2015: Creation of layers and points required by Practicum Superviso
                         used and its functionalities
 
 Applications used: CodeIgniter, phpMyAdmin, JOSM
+Site/Server used: 202.92.144.239/uplbosm2
 
 July 20 - 21, 2015: Merging of the maps and the site
 
