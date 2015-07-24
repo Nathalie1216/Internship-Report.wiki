@@ -4,4 +4,6 @@ At first, due to its recommendation, the authors first used native PHP using Pos
 
 Due to similar past projects that involved the authors and inexperience to the first proposed database application, it was decided that a framework will be used i.e. CodeIgniter and concerning the database information, the application phpMyAdmin was chosen. CodeIgniter was chosen since it was easier to manage compared to native PHP and has been tackled by several courses taken by members of the team. And, phpMyAdmin was chosen since it is a simple application fit for storing and managing databases that will be used for the site.
 
-Several benefits have been reaped by the team members from accomplishing the project. The members were able to experience several perspectives of their used framework
+Several benefits have been reaped by the team members from accomplishing the project. The members were able to experience several perspectives of their used framework. Compared to their previous knowledge in CodeIgniter, their knowledge has grown well since, as they were working as a smaller team, each of them is faced with more work that helped minimize the instances of freeloading. Thus, this increased a higher percentage of learning through team consultation and self-teaching.
+
+For this project, it can be fully realized that whenever a team consists of a number of members
