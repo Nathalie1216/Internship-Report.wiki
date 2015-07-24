@@ -7,8 +7,7 @@ June 29 - July 3, 2015: Working with OpenStreetMap and its components, Startup f
 July 6 - 17, 2015: Creation of layers and points required by Practicum Supervisor, Creation of web-based site to
                         used and its functionalities
 
-Server address used: 202.92.144.239
-Applications used: CodeIgniter, phpMyAdmin
+Applications used: CodeIgniter, phpMyAdmin, JOSM
 
 July 20 - 21, 2015: Merging of the maps and the site
 
