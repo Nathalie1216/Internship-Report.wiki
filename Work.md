@@ -10,4 +10,6 @@ July 6 - 17, 2015: Creation of layers and points required by Practicum Superviso
 Server address used: 202.92.144.239
 Applications used: CodeIgniter, phpMyAdmin
 
-July 20 - 21, 2015: Merging of the maps and the site, Presentation
+July 20 - 21, 2015: Merging of the maps and the site
+
+July 22, 2015: Presentation
