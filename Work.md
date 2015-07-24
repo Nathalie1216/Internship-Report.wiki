@@ -1,6 +1,6 @@
 June 17 - June 26, 2015: Creation of server to be used, Installation of softwares to be used, debugging of errors
 
-Source used:http://wiki.openstreetmap.org/wiki/User:SomeoneElse/Ubuntu_1404_tileserver
+Source used: http://wiki.openstreetmap.org/wiki/User:SomeoneElse/Ubuntu_1404_tileserver
 
 June 29 - July 3, 2015: Working with OpenStreetMap and its components, Startup for SRS and other manuals for documentation
 
